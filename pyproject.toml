@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astral-sun-tools"
+version = "0.1.0"
+description = "Small, typed helpers for common sun and twilight scheduling queries built on Astral."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = ["astral>=2.2"]
+
+[project.optional-dependencies]
+dev = ["black", "pytest"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
