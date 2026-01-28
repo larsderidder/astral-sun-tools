@@ -20,8 +20,8 @@ Requires `astral` at runtime.
 Install from source:
 
 ```bash
-git clone <repo-url>
-cd <repo-name>
+git clone git@github.com:larsderidder/astral-sun-tools.git
+cd astral-sun-tools
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install -U pip
