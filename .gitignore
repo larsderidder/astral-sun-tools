@@ -8,3 +8,10 @@ build/
 .pytest_cache/
 .coverage
 .mypy_cache/
+
+.idea/
+.env
+.env.*
+!.env.example
+project-export-*.csv
+assignee-map.json
